@@ -1,0 +1,2317 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 4,
+ "source_count": 24,
+ "pages": [
+  {
+   "url": "/mechanistic-interpretability-of-large/",
+   "title": "Can We Really See Inside a Large Language Model?",
+   "description": "Mechanistic interpretability (often shortened to “mech interp”) is the attempt to reverse-engineer the internal computations of a large language model (LLM)...",
+   "word_count": 1790,
+   "section_count": 9,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What “mechanistic” adds to ordinary model explanations"
+    },
+    {
+     "level": 2,
+     "text": "The transformer as a circuit: attention, MLPs and the residual stream"
+    },
+    {
+     "level": 2,
+     "text": "Induction heads show what a circuit claim looks like"
+    },
+    {
+     "level": 2,
+     "text": "Superposition and sparse autoencoders: features without a clean neuron"
+    },
+    {
+     "level": 2,
+     "text": "Activation patching turns correlation into a causal test"
+    },
+    {
+     "level": 2,
+     "text": "Where the evidence is strongest — and where it is still thin"
+    },
+    {
+     "level": 2,
+     "text": "How to judge a mechanistic-interpretability claim"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 56,
+   "unique_sources": 9,
+   "modality_counts": {
+    "reported_fact": 2,
+    "statement": 59,
+    "disputed": 2,
+    "speculation": 2,
+    "inference": 3
+   }
+  },
+  {
+   "url": "/does-activation-patching-prove-an-llm/",
+   "title": "Does Activation Patching Prove an LLM Circuit Is Real?",
+   "description": "Activation patching tests whether swapping an internal signal changes behaviour, making it central to evidence about attention heads and circuits.",
+   "word_count": 1588,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What activation patching can—and cannot—prove"
+    },
+    {
+     "level": 2,
+     "text": "How patching separates correlation from cause"
+    },
+    {
+     "level": 2,
+     "text": "Circuit claims in practice: induction heads, syllogisms and legal QA"
+    },
+    {
+     "level": 2,
+     "text": "Redundancy, controls and the contested part of circuit discovery"
+    },
+    {
+     "level": 2,
+     "text": "How to read a patching claim"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 58,
+   "unique_sources": 7,
+   "modality_counts": {
+    "statement": 52,
+    "inference": 2,
+    "speculation": 2,
+    "disputed": 1,
+    "reported_fact": 1
+   }
+  },
+  {
+   "url": "/mechanistic-interpretability-of-large-language-mod/contents/",
+   "title": "Mechanistic interpretability of large language mod: All Topics",
+   "description": "Guide to sub-topic pages of Mechanistic interpretability of large language",
+   "word_count": 40,
+   "section_count": 1,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Explore Topics in Mechanistic interpretability of large language mod"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 2
+   }
+  },
+  {
+   "url": "/sparse-autoencoders/",
+   "title": "Can Sparse Autoencoders Find the Features Inside an LLM?",
+   "description": "Sparse autoencoders try to separate overlapping concepts into interpretable features, but their coverage and faithfulness remain contested.",
+   "word_count": 1594,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Why superposition hides clean features"
+    },
+    {
+     "level": 2,
+     "text": "How a sparse autoencoder extracts candidate features"
+    },
+    {
+     "level": 2,
+     "text": "What feature steering proves — and what it cannot"
+    },
+    {
+     "level": 2,
+     "text": "What remains contested: coverage, splitting and faithfulness"
+    },
+    {
+     "level": 2,
+     "text": "How to judge an SAE claim without overclaiming"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 61,
+   "unique_sources": 8,
+   "modality_counts": {
+    "statement": 48,
+    "disputed": 2,
+    "inference": 3,
+    "speculation": 2,
+    "reported_fact": 4
+   }
+  }
+ ],
+ "sources": [
+  {
+   "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 29
+  },
+  {
+   "href": "https://arxiv.org/html/2404.15255v1",
+   "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 29
+  },
+  {
+   "href": "https://arxiv.org/html/2503.05613v3",
+   "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 19
+  },
+  {
+   "href": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+   "label": "On the Limits of Sparse Autoencoders: A Theoretical Framework and Reweighted Remedy — ICLR 2026 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html. Accessed December 20, 2026",
+   "domain": "proceedings.iclr.cc",
+   "cited_by": 12
+  },
+  {
+   "href": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+   "label": "Activation Patching & Causal Tracing in LLMs \\| LLMs Blog. https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models. Accessed December 20, 2026",
+   "domain": "llms.blog",
+   "cited_by": 11
+  },
+  {
+   "href": "https://arxiv.org/abs/2602.11180",
+   "label": "Mechanistic Interpretability for Large Language Model Alignment: Progress, Challenges, and Future Directions — arXiv. https://arxiv.org/abs/2602.11180. Accessed December 20, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 10
+  },
+  {
+   "href": "https://pair.withgoogle.com/explorables/sae/",
+   "label": "Mapping LLMs with Sparse Autoencoders — Google PAIR Explorables. https://pair.withgoogle.com/explorables/sae/. Accessed December 20, 2026",
+   "domain": "pair.withgoogle.com",
+   "cited_by": 9
+  },
+  {
+   "href": "https://www.anthropic.com/research/mapping-mind-language-model",
+   "label": "Mapping the mind of a large language model — Anthropic. https://www.anthropic.com/research/mapping-mind-language-model. Accessed December 20, 2026",
+   "domain": "anthropic.com",
+   "cited_by": 7
+  },
+  {
+   "href": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+   "label": "Sparse Autoencoders Find Highly Interpretable Features in Language Models — ICLR 2024 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html. Accessed December 20, 2026",
+   "domain": "proceedings.iclr.cc",
+   "cited_by": 7
+  },
+  {
+   "href": "https://arxiv.org/abs/2309.08600",
+   "label": "Sparse Autoencoders Find Highly Interpretable Features in Language Models — arXiv. https://arxiv.org/abs/2309.08600. Accessed December 20, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 6
+  },
+  {
+   "href": "https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42",
+   "label": "Are LLMs Syllogistic Reasoners? A Mechanistic Interpretation — Springer. https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42. Accessed December 20, 2026",
+   "domain": "link.springer.com",
+   "cited_by": 5
+  },
+  {
+   "href": "https://doi.org/10.18653/v1/2024.blackboxnlp-1.25",
+   "label": "Attribution Patching Outperforms Automated Circuit Discovery — ACL Anthology. https://doi.org/10.18653/v1/2024.blackboxnlp-1.25. Accessed December 20, 2026",
+   "domain": "doi.org",
+   "cited_by": 5
+  },
+  {
+   "href": "https://aclanthology.org/2026.emnlp-main.1562/",
+   "label": "On the Role of Supporting Evidence in LLM Reasoning: A Causal Analysis of Legal QA with Activation Patching — ACL Anthology. https://aclanthology.org/2026.emnlp-main.1562/. Accessed December 20, 2026",
+   "domain": "aclanthology.org",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.pnas.org/doi/10.1073/pnas.2506316122",
+   "label": "Sparse autoencoders uncover biologically interpretable features in … — PNAS. https://www.pnas.org/doi/10.1073/pnas.2506316122. Accessed December 20, 2026",
+   "domain": "pnas.org",
+   "cited_by": 4
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Large_language_model",
+   "label": "Large language model — Wikipedia. https://en.wikipedia.org/wiki/Large_language_model. Accessed December 20, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 3
+  },
+  {
+   "href": "https://dejan.ai/blog/advanced-interpretability-techniques-for-tracing-llm-activations/",
+   "label": "Advanced Interpretability Techniques for Tracing LLM Activations — Dejan.ai. https://dejan.ai/blog/advanced-interpretability-techniques-for-tracing-llm-activations/. Accessed December 20, 2026",
+   "domain": "dejan.ai",
+   "cited_by": 3
+  },
+  {
+   "href": "https://www.nature.com/articles/s41592-025-02836-7",
+   "label": "InterPLM: discovering interpretable features in protein language models — Nature Methods. https://www.nature.com/articles/s41592-025-02836-7. Accessed December 20, 2026",
+   "domain": "nature.com",
+   "cited_by": 3
+  },
+  {
+   "href": "https://aclanthology.org/2025.findings-acl.679/",
+   "label": "Mechanistic Interpretability of Emotion Inference in Large Language Models — ACL Anthology. https://aclanthology.org/2025.findings-acl.679/. Accessed December 20, 2026",
+   "domain": "aclanthology.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://link.springer.com/article/10.1007/s11098-026-02513-1",
+   "label": "Mechanistic indicators of understanding in large language models — Springer. https://link.springer.com/article/10.1007/s11098-026-02513-1. Accessed December 20, 2026",
+   "domain": "link.springer.com",
+   "cited_by": 2
+  },
+  {
+   "href": "https://arxiv.org/abs/2407.11215",
+   "label": "Mechanistic interpretability of large language models with applications to the financial services industry — arXiv. https://arxiv.org/abs/2407.11215. Accessed December 20, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://dl.acm.org/doi/10.1145/3677052.3698612",
+   "label": "Mechanistic interpretability of large language models with applications … — ACM Digital Library. https://dl.acm.org/doi/10.1145/3677052.3698612. Accessed December 20, 2026",
+   "domain": "dl.acm.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://journals.sagepub.com/doi/10.3233/FAIA260476",
+   "label": "Geospatial Mechanistic Interpretability of Large Language Models — SAGE Journals. https://journals.sagepub.com/doi/10.3233/FAIA260476. Accessed December 20, 2026",
+   "domain": "journals.sagepub.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Transformer_%28deep_learning%29",
+   "label": "Transformer (deep learning) — Wikipedia. https://en.wikipedia.org/wiki/Transformer_%28deep_learning%29. Accessed December 20, 2026",
+   "domain": "en.wikipedia.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://math.observer/breakthroughs/sparse-autoencoders-interpretable-features/",
+   "label": "Sparse autoencoders recover interpretable features in language models — math.observer. https://math.observer/breakthroughs/sparse-autoencoders-interpretable-features/. Accessed December 20, 2026",
+   "domain": "math.observer",
+   "cited_by": 1
+  }
+ ],
+ "claims": [
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "They are local, causal explanations: induction-head circuits, [activation-patching]({{ 'does-activation-patching-prove-an-llm/' | relative_url }}) studies, and [sparse-autoencoder features]({{ 'sparse-autoencoders/' | relative_url }}) that can be inspected and sometimes steered Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.anthropic.com/research/mapping-mind-language-model",
+     "domain": "anthropic.com",
+     "label": "Mapping the mind of a large language model — Anthropic. https://www.anthropic.com/research/mapping-mind-language-model. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "That evidence is real and useful, but several headline claims about “features”, “circuits” and “understanding” remain contested or early-stage Source details in endnotes..",
+   "modality": "disputed",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://arxiv.org/abs/2602.11180",
+     "domain": "arxiv.org",
+     "label": "Mechanistic Interpretability for Large Language Model Alignment: Progress, Challenges, and Future Directions — arXiv. https://arxiv.org/abs/2602.11180. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "A mechanistic explanation tries to say how the model computes that answer: which attention heads and multilayer-perceptron (MLP) blocks carry the relevant information, how they interact across layers, and what changes when those internal signals are interrupted Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "An explanation that merely labels a component “the legal concept” or “the sentiment head” is not mechanistic unless it specifies where the information comes from and how it changes the output Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "The same behaviour can be produced by redundant pathways, and a component that looks important in one prompt may be irrelevant in another Source details in endnotes. Source details in endnotes..",
+   "modality": "speculation",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Large_language_model",
+     "domain": "en.wikipedia.org",
+     "label": "Large language model — Wikipedia. https://en.wikipedia.org/wiki/Large_language_model. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "Mechanistic interpretability therefore relies on interventions, not only visualisation: if changing an internal activation changes a specific behaviour, that is stronger evidence than noting that the activation happens to correlate with the behaviour Source details in endnotes..",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "In a transformer-based LLM, token embeddings are progressively transformed by attention heads and MLP blocks across layers Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Large_language_model",
+     "domain": "en.wikipedia.org",
+     "label": "Large language model — Wikipedia. https://en.wikipedia.org/wiki/Large_language_model. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "A useful way to describe the computation is the residual stream: a shared running state that each component reads from and writes to, allowing information to persist and combine across the network Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "Attention heads use query–key matching to decide which positions to attend to and value outputs to move information between positions; MLPs apply learned transformations at each position Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Large_language_model",
+     "domain": "en.wikipedia.org",
+     "label": "Large language model — Wikipedia. https://en.wikipedia.org/wiki/Large_language_model. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "A circuit is a subgraph of that computation: a set of components and connections that together implement a task-relevant algorithm Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "A feature circuit extends the idea from neurons or attention heads to interpretable features extracted from activations, so that the causal story is told in terms of concepts rather than only physical components Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.anthropic.com/research/mapping-mind-language-model",
+     "domain": "anthropic.com",
+     "label": "Mapping the mind of a large language model — Anthropic. https://www.anthropic.com/research/mapping-mind-language-model. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "Open-source tooling such as TransformerLens is widely used to make these experiments practical: it lets researchers capture or replace intermediate activations and run controlled ablations and patching experiments without rewriting the model Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "An induction head is an attention head that learns to attend to a previous occurrence of the current token and copy what followed it, allowing a model to predict repeated sequences and, more generally, to use patterns supplied in the prompt Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "This is one of the clearest worked examples in the field: researchers can examine attention patterns, ablate the head, and use activation patching to test whether the head is causally involved in the behaviour Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "In small transformer models, induction-head circuits have been studied as concrete two-layer mechanisms rather than broad metaphors for “learning from context” Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "It names a component, describes the information flow, and predicts what happens when the component is disrupted Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "The caution is equally important: finding an induction-like head does not mean that all in-context learning is induction, and a mechanism identified in a small model need not be the whole story in a larger one with many redundant circuits Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "Models can represent many more concepts or “features” than they have dimensions or individual neurons, so similar concepts become encoded in overlapping, non-orthogonal directions; this is why a single neuron can appear polysemantic rather than cleanly labelable Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "An SAE is trained to reconstruct a model’s activation vector through a sparse bottleneck, encouraging a small number of latent units to be active for any given input; those units are then interpreted as candidate features Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "Anthropic’s 2024 report on mapping a large language model described scaling this approach to extract millions of interpretable features from Claude 3 Sonnet and using feature amplification or suppression as an experimental tool Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.anthropic.com/research/mapping-mind-language-model",
+     "domain": "anthropic.com",
+     "label": "Mapping the mind of a large language model — Anthropic. https://www.anthropic.com/research/mapping-mind-language-model. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "The promise is a more tractable vocabulary for circuits and steering: instead of asking what a neuron does, researchers ask which features are present and how they drive behaviour Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.anthropic.com/research/mapping-mind-language-model",
+     "domain": "anthropic.com",
+     "label": "Mapping the mind of a large language model — Anthropic. https://www.anthropic.com/research/mapping-mind-language-model. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "SAEs are models of activations, not direct readouts of the model’s “true” concepts; their coverage, stability and faithfulness are active research questions Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://arxiv.org/abs/2602.11180",
+     "domain": "arxiv.org",
+     "label": "Mechanistic Interpretability for Large Language Model Alignment: Progress, Challenges, and Future Directions — arXiv. https://arxiv.org/abs/2602.11180. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "A feature that is human-interpretable, or that changes behaviour when steered, may still be an incomplete or indirect description of the underlying computation Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://arxiv.org/abs/2602.11180",
+     "domain": "arxiv.org",
+     "label": "Mechanistic Interpretability for Large Language Model Alignment: Progress, Challenges, and Future Directions — arXiv. https://arxiv.org/abs/2602.11180. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "Researchers run a model on a clean prompt and on a corrupted prompt, replace an activation in one run with the corresponding activation from the other, and measure whether the target behaviour is restored or altered Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "If patching a component reliably changes the behaviour, that component is causally relevant to the task under study; if it does not, the component may be redundant, task-specific, or simply not on the pathway being tested Source details in endnotes..",
+   "modality": "speculation",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "Attention-head analysis often combines patching with ablations and attention-pattern inspection, while feature-circuit work applies similar interventions to SAE features rather than only to physical components Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "A component can be causally relevant without being the algorithm, patching can create activations outside the model’s normal distribution, and multiple components can compensate for one another Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://arxiv.org/abs/2602.11180",
+     "domain": "arxiv.org",
+     "label": "Mechanistic Interpretability for Large Language Model Alignment: Progress, Challenges, and Future Directions — arXiv. https://arxiv.org/abs/2602.11180. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "The most secure findings are local and task-specific: induction-head circuits in small transformers, causal localisation through activation patching, and SAE features that are interpretable and can be steered in controlled settings Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.anthropic.com/research/mapping-mind-language-model",
+     "domain": "anthropic.com",
+     "label": "Mapping the mind of a large language model — Anthropic. https://www.anthropic.com/research/mapping-mind-language-model. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "An ACL Findings paper examines mechanistic interpretability of emotion inference in LLMs Source details in endnotes.; an arXiv paper and an ACM record describe applications to the financial services industry Source details in endnotes. Source details in endnotes.; a SAGE/FAIA record addresses geospatial mechanistic interpretability Source details in endnotes.; and a Springer article discusses mechanistic indicators of understanding in LLMs Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://aclanthology.org/2025.findings-acl.679/",
+     "domain": "aclanthology.org",
+     "label": "Mechanistic Interpretability of Emotion Inference in Large Language Models — ACL Anthology. https://aclanthology.org/2025.findings-acl.679/. Accessed December 20, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://arxiv.org/abs/2407.11215",
+     "domain": "arxiv.org",
+     "label": "Mechanistic interpretability of large language models with applications to the financial services industry — arXiv. https://arxiv.org/abs/2407.11215. Accessed December 20, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://dl.acm.org/doi/10.1145/3677052.3698612",
+     "domain": "dl.acm.org",
+     "label": "Mechanistic interpretability of large language models with applications … — ACM Digital Library. https://dl.acm.org/doi/10.1145/3677052.3698612. Accessed December 20, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://journals.sagepub.com/doi/10.3233/FAIA260476",
+     "domain": "journals.sagepub.com",
+     "label": "Geospatial Mechanistic Interpretability of Large Language Models — SAGE Journals. https://journals.sagepub.com/doi/10.3233/FAIA260476. Accessed December 20, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://link.springer.com/article/10.1007/s11098-026-02513-1",
+     "domain": "link.springer.com",
+     "label": "Mechanistic indicators of understanding in large language models — Springer. https://link.springer.com/article/10.1007/s11098-026-02513-1. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "Anthropic’s Claude 3 Sonnet work is a case study in feature extraction, not a complete map of the model Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://www.anthropic.com/research/mapping-mind-language-model",
+     "domain": "anthropic.com",
+     "label": "Mapping the mind of a large language model — Anthropic. https://www.anthropic.com/research/mapping-mind-language-model. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "A recent review focused on LLM alignment highlights challenges in scaling, evaluating and using mechanistic findings for safety Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://arxiv.org/abs/2602.11180",
+     "domain": "arxiv.org",
+     "label": "Mechanistic Interpretability for Large Language Model Alignment: Progress, Challenges, and Future Directions — arXiv. https://arxiv.org/abs/2602.11180. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "The philosophical question of whether “mechanistic indicators” establish understanding is still debated Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://link.springer.com/article/10.1007/s11098-026-02513-1",
+     "domain": "link.springer.com",
+     "label": "Mechanistic indicators of understanding in large language models — Springer. https://link.springer.com/article/10.1007/s11098-026-02513-1. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "And circuit findings can be task-specific, redundant or sensitive to experimental design, so generalisation across models and tasks remains an open problem Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://arxiv.org/abs/2602.11180",
+     "domain": "arxiv.org",
+     "label": "Mechanistic Interpretability for Large Language Model Alignment: Progress, Challenges, and Future Directions — arXiv. https://arxiv.org/abs/2602.11180. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "- **Is it causal?** Does the study patch, ablate or steer an internal component, or only show that a component correlates with the output? Source details in endnotes. - **Is the unit stable?** For SAE work, does a feature recur across seeds, model sizes or training runs, and is its interpretation tested against controls? Source details in endnotes. - **Is there a control?** Random features, shuffled prompts, irrelevant components and alternative patching sites should be compared with the claimed mechanism Source details in endnotes. Source details in endnotes.. - **Is it reproducible?** Released code, prompts, checkpoints and intervention details make a claim inspectable; TransformerLens and similar tooling make local replication more accessible Source details in endnotes.. - **What is the publication status?** An ACL Findings paper Source details in endnotes. and an arXiv review Source details in endnotes. are different kinds of evidence, and a compelling example in one model is not yet a universal mechanism.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    4,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://arxiv.org/abs/2602.11180",
+     "domain": "arxiv.org",
+     "label": "Mechanistic Interpretability for Large Language Model Alignment: Progress, Challenges, and Future Directions — arXiv. https://arxiv.org/abs/2602.11180. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://aclanthology.org/2025.findings-acl.679/",
+     "domain": "aclanthology.org",
+     "label": "Mechanistic Interpretability of Emotion Inference in Large Language Models — ACL Anthology. https://aclanthology.org/2025.findings-acl.679/. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/mechanistic-interpretability-of-large/",
+   "text": "It has produced a small set of concrete, causal mechanisms and a promising feature-level toolkit, while leaving the hard problems—faithful feature extraction, circuit generalisation, and reliable safety applications—open Source details in endnotes. Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    3,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+     "domain": "en.wikipedia.org",
+     "label": "Mechanistic interpretability — Wikipedia. https://en.wikipedia.org/wiki/Mechanistic_interpretability. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.anthropic.com/research/mapping-mind-language-model",
+     "domain": "anthropic.com",
+     "label": "Mapping the mind of a large language model — Anthropic. https://www.anthropic.com/research/mapping-mind-language-model. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://arxiv.org/abs/2602.11180",
+     "domain": "arxiv.org",
+     "label": "Mechanistic Interpretability for Large Language Model Alignment: Progress, Challenges, and Future Directions — arXiv. https://arxiv.org/abs/2602.11180. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "Activation patching is the workhorse causal test in mechanistic interpretability: researchers run a language model on two related prompts, copy an internal activation from one run into the other, and measure whether the model's output changes Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "The short answer to whether this proves a circuit is real is that it can establish causal relevance for a specific component, prompt pair and behaviour, but it does not by itself establish that the circuit is complete, unique or general Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+     "domain": "llms.blog",
+     "label": "Activation Patching & Causal Tracing in LLMs \\| LLMs Blog. https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "That distinction matters because activation patching is increasingly used to support claims about attention heads, reasoning circuits and safety-relevant mechanisms, including in legal question answering and syllogistic reasoning Source details in endnotes. Source details in endnotes..",
+   "modality": "inference",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://aclanthology.org/2026.emnlp-main.1562/",
+     "domain": "aclanthology.org",
+     "label": "On the Role of Supporting Evidence in LLM Reasoning: A Causal Analysis of Legal QA with Activation Patching — ACL Anthology. https://aclanthology.org/2026.emnlp-main.1562/. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42",
+     "domain": "link.springer.com",
+     "label": "Are LLMs Syllogistic Reasoners? A Mechanistic Interpretation — Springer. https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "Activation patching compares a \"clean\" prompt that produces a target behaviour with a \"corrupted\" prompt in which that behaviour is disrupted, then swaps an internal activation at a chosen layer, token position or component Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "In the denoising direction, a clean activation is patched into the corrupted run: if the behaviour returns, the patched component is carrying information that matters for the task Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "In the noising direction, a corrupted activation is patched into the clean run: if performance drops, the component is being used in the clean computation Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "The method is sometimes discussed alongside causal tracing and similar attribution techniques Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+     "domain": "llms.blog",
+     "label": "Activation Patching & Causal Tracing in LLMs \\| LLMs Blog. https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "A positive patching result says that, for this task and metric, this activation has a causal influence on the output Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "It does not say that the component is the only route to the behaviour, that every prompt uses the same route, or that the patched activation corresponds to a single human-labelled concept Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+     "domain": "llms.blog",
+     "label": "Activation Patching & Causal Tracing in LLMs \\| LLMs Blog. https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "A null result is similarly ambiguous: the component could be irrelevant, redundant, or simply inactive under the chosen corruption Source details in endnotes. Source details in endnotes..",
+   "modality": "speculation",
+   "markers": [
+    2,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://dejan.ai/blog/advanced-interpretability-techniques-for-tracing-llm-activations/",
+     "domain": "dejan.ai",
+     "label": "Advanced Interpretability Techniques for Tracing LLM Activations — Dejan.ai. https://dejan.ai/blog/advanced-interpretability-techniques-for-tracing-llm-activations/. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "In a transformer, token representations are updated through attention heads and multilayer-perceptron (MLP) blocks that read from and write to a shared residual stream Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://en.wikipedia.org/wiki/Transformer_%28deep_learning%29",
+     "domain": "en.wikipedia.org",
+     "label": "Transformer (deep learning) — Wikipedia. https://en.wikipedia.org/wiki/Transformer_%28deep_learning%29. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "Patching that component's output and seeing the answer shift is stronger evidence of causal involvement Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "Researchers usually measure the effect with a task-specific quantity, such as the difference in probability between a correct and incorrect answer, or a logit difference at the output Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+     "domain": "llms.blog",
+     "label": "Activation Patching & Causal Tracing in LLMs \\| LLMs Blog. https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "Patching can target the residual stream, an attention-head output, an MLP output or a connection between components Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "The analysis is therefore a form of local causal graph discovery: it asks which nodes and edges matter for one input distribution defined by the clean and corrupted prompt pairs Source details in endnotes. Source details in endnotes..",
+   "modality": "inference",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+     "domain": "llms.blog",
+     "label": "Activation Patching & Causal Tracing in LLMs \\| LLMs Blog. https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "An induction head is an attention head that learns to attend to an earlier occurrence of the current token and copy what followed it, supporting repeated-sequence prediction Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "Patching and ablation tests ask whether disrupting that head changes the model's prediction on repeated sequences, which is why induction heads are often treated as a template for what a mechanistic circuit claim should look like Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+     "domain": "llms.blog",
+     "label": "Activation Patching & Causal Tracing in LLMs \\| LLMs Blog. https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "The template is useful but narrow: finding an induction-like head does not mean all in-context learning is induction, and a circuit identified in one small model need not be the whole story in a larger one Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "A 2026 ACL paper uses activation patching for a causal analysis of supporting evidence in legal question answering Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://aclanthology.org/2026.emnlp-main.1562/",
+     "domain": "aclanthology.org",
+     "label": "On the Role of Supporting Evidence in LLM Reasoning: A Causal Analysis of Legal QA with Activation Patching — ACL Anthology. https://aclanthology.org/2026.emnlp-main.1562/. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "A Springer chapter applies mechanistic interpretation to syllogistic reasoning Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42",
+     "domain": "link.springer.com",
+     "label": "Are LLMs Syllogistic Reasoners? A Mechanistic Interpretation — Springer. https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "Work on attribution patching, a gradient-based approximation to activation patching, reports that it outperforms automated circuit discovery on the benchmark studied Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://doi.org/10.18653/v1/2024.blackboxnlp-1.25",
+     "domain": "doi.org",
+     "label": "Attribution Patching Outperforms Automated Circuit Discovery — ACL Anthology. https://doi.org/10.18653/v1/2024.blackboxnlp-1.25. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "These papers are useful evidence that patching can be applied beyond toy attention patterns; they are also local demonstrations, not a general proof that the recovered circuits are exhaustive Source details in endnotes. Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    4,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://aclanthology.org/2026.emnlp-main.1562/",
+     "domain": "aclanthology.org",
+     "label": "On the Role of Supporting Evidence in LLM Reasoning: A Causal Analysis of Legal QA with Activation Patching — ACL Anthology. https://aclanthology.org/2026.emnlp-main.1562/. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42",
+     "domain": "link.springer.com",
+     "label": "Are LLMs Syllogistic Reasoners? A Mechanistic Interpretation — Springer. https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42. Accessed December 20, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://doi.org/10.18653/v1/2024.blackboxnlp-1.25",
+     "domain": "doi.org",
+     "label": "Attribution Patching Outperforms Automated Circuit Discovery — ACL Anthology. https://doi.org/10.18653/v1/2024.blackboxnlp-1.25. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "If two or more components can compensate for one another, ablating or patching a single component can understate its normal role, because the model reroutes information around the intervention Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+     "domain": "llms.blog",
+     "label": "Activation Patching & Causal Tracing in LLMs \\| LLMs Blog. https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "Conversely, a component that produces a large patching effect can still be one part of a distributed computation rather than the algorithm itself Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "Patching combines an activation from one prompt with the rest of another prompt, which can create an internal state the model would never produce during ordinary inference Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+     "domain": "llms.blog",
+     "label": "Activation Patching & Causal Tracing in LLMs \\| LLMs Blog. https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "This is why corruption design matters: replacing a token with an unrelated word, changing a fact, or altering only a syntactic feature can produce different patching maps Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://dejan.ai/blog/advanced-interpretability-techniques-for-tracing-llm-activations/",
+     "domain": "dejan.ai",
+     "label": "Advanced Interpretability Techniques for Tracing LLM Activations — Dejan.ai. https://dejan.ai/blog/advanced-interpretability-techniques-for-tracing-llm-activations/. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "Patching one component at a time tests a hypothesis; discovering a circuit across many layers, heads and edges requires selecting which nodes and edges to test, and that search can be sensitive to method and hyperparameters Source details in endnotes. Source details in endnotes..",
+   "modality": "speculation",
+   "markers": [
+    2,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://doi.org/10.18653/v1/2024.blackboxnlp-1.25",
+     "domain": "doi.org",
+     "label": "Attribution Patching Outperforms Automated Circuit Discovery — ACL Anthology. https://doi.org/10.18653/v1/2024.blackboxnlp-1.25. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "Attribution patching speeds this up by approximating activation effects with gradients, but its success in a benchmark does not make it a substitute for direct patching in every setting Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://doi.org/10.18653/v1/2024.blackboxnlp-1.25",
+     "domain": "doi.org",
+     "label": "Attribution Patching Outperforms Automated Circuit Discovery — ACL Anthology. https://doi.org/10.18653/v1/2024.blackboxnlp-1.25. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "A strong study compares the claimed component with random components, tests whether irrelevant prompt changes also produce effects, reports both noising and denoising results where possible, and checks whether the finding survives different prompts, seeds or model sizes Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+     "domain": "llms.blog",
+     "label": "Activation Patching & Causal Tracing in LLMs \\| LLMs Blog. https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "Without such controls, a patching plot is evidence of causal relevance on one task, not a proof of a general circuit Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://dejan.ai/blog/advanced-interpretability-techniques-for-tracing-llm-activations/",
+     "domain": "dejan.ai",
+     "label": "Advanced Interpretability Techniques for Tracing LLM Activations — Dejan.ai. https://dejan.ai/blog/advanced-interpretability-techniques-for-tracing-llm-activations/. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "- **Prompts and metric:** Does the study say how the clean and corrupted prompts differ and what output measure was used? Source details in endnotes. - **Intervention site:** Which layer, token position and component were patched—residual stream, attention head, MLP or edge? Source details in endnotes. - **Direction and controls:** Were noising and denoising tested, and were random components or irrelevant prompt changes compared? Source details in endnotes. Source details in endnotes. - **Redundancy:** Did the authors test whether other components compensate when the target is disrupted? Source details in endnotes. - **Generalisation:** Is the claim limited to the task and prompt distribution studied, or tested across tasks, seeds or models? Source details in endnotes. Source details in endnotes.",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://aclanthology.org/2026.emnlp-main.1562/",
+     "domain": "aclanthology.org",
+     "label": "On the Role of Supporting Evidence in LLM Reasoning: A Causal Analysis of Legal QA with Activation Patching — ACL Anthology. https://aclanthology.org/2026.emnlp-main.1562/. Accessed December 20, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42",
+     "domain": "link.springer.com",
+     "label": "Are LLMs Syllogistic Reasoners? A Mechanistic Interpretation — Springer. https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+     "domain": "llms.blog",
+     "label": "Activation Patching & Causal Tracing in LLMs \\| LLMs Blog. https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "On that reading, activation patching is strongest as evidence of local causal relevance: a specific component or edge matters for a defined behaviour under an explicit intervention Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "It is weaker as evidence of a unique, complete or general-purpose circuit, especially in models where redundancy and distributed computation are expected Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+     "domain": "llms.blog",
+     "label": "Activation Patching & Causal Tracing in LLMs \\| LLMs Blog. https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/does-activation-patching-prove-an-llm/",
+   "text": "The method has given mechanistic interpretability some of its clearest empirical anchors—attention-head circuits, reasoning analyses and automated circuit-discovery tools—while leaving the larger question of how to prove a circuit is \"real\" in a full-scale model genuinely open Source details in endnotes. Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2,
+    4,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/html/2404.15255v1",
+     "domain": "arxiv.org",
+     "label": "How to use and interpret activation patching — arXiv. https://arxiv.org/html/2404.15255v1. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42",
+     "domain": "link.springer.com",
+     "label": "Are LLMs Syllogistic Reasoners? A Mechanistic Interpretation — Springer. https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42. Accessed December 20, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://doi.org/10.18653/v1/2024.blackboxnlp-1.25",
+     "domain": "doi.org",
+     "label": "Attribution Patching Outperforms Automated Circuit Discovery — ACL Anthology. https://doi.org/10.18653/v1/2024.blackboxnlp-1.25. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "An SAE learns a sparse, wider dictionary of latent units from a model's activations, producing candidate \"features\" that people can inspect, ablate or steer Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://pair.withgoogle.com/explorables/sae/",
+     "domain": "pair.withgoogle.com",
+     "label": "Mapping LLMs with Sparse Autoencoders — Google PAIR Explorables. https://pair.withgoogle.com/explorables/sae/. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "The short answer to whether they recover interpretable LLM features is yes, sometimes and locally: peer-reviewed work reports highly interpretable features, and later studies use them in scientific domains Source details in endnotes. Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2,
+    3,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/abs/2309.08600",
+     "domain": "arxiv.org",
+     "label": "Sparse Autoencoders Find Highly Interpretable Features in Language Models — arXiv. https://arxiv.org/abs/2309.08600. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+     "domain": "proceedings.iclr.cc",
+     "label": "Sparse Autoencoders Find Highly Interpretable Features in Language Models — ICLR 2024 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html. Accessed December 20, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.pnas.org/doi/10.1073/pnas.2506316122",
+     "domain": "pnas.org",
+     "label": "Sparse autoencoders uncover biologically interpretable features in … — PNAS. https://www.pnas.org/doi/10.1073/pnas.2506316122. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "But SAEs are not a complete or guaranteed faithful map of a model's concepts: their coverage, stability and causal meaning remain contested Source details in endnotes. Source details in endnotes..",
+   "modality": "disputed",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+     "domain": "proceedings.iclr.cc",
+     "label": "On the Limits of Sparse Autoencoders: A Theoretical Framework and Reweighted Remedy — ICLR 2026 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "At a given layer, an LLM represents the current context as a high-dimensional activation vector, and research on superposition suggests that models encode more concepts or \"features\" than they have dimensions, so related features overlap in non-orthogonal directions Source details in endnotes. Source details in endnotes..",
+   "modality": "inference",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://pair.withgoogle.com/explorables/sae/",
+     "domain": "pair.withgoogle.com",
+     "label": "Mapping LLMs with Sparse Autoencoders — Google PAIR Explorables. https://pair.withgoogle.com/explorables/sae/. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "A single neuron can therefore respond to several unrelated patterns, which makes a neuron-by-neuron reading of the model unreliable Source details in endnotes. Source details in endnotes..",
+   "modality": "inference",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/abs/2309.08600",
+     "domain": "arxiv.org",
+     "label": "Sparse Autoencoders Find Highly Interpretable Features in Language Models — arXiv. https://arxiv.org/abs/2309.08600. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+     "domain": "proceedings.iclr.cc",
+     "label": "Sparse Autoencoders Find Highly Interpretable Features in Language Models — ICLR 2024 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "A sparse autoencoder treats this as a dictionary-learning problem: instead of assuming each concept has its own dedicated dimension, it looks for an overcomplete set of directions in activation space, with the hope that any given input activates only a few of them at once Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://pair.withgoogle.com/explorables/sae/",
+     "domain": "pair.withgoogle.com",
+     "label": "Mapping LLMs with Sparse Autoencoders — Google PAIR Explorables. https://pair.withgoogle.com/explorables/sae/. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "An encoder maps an activation vector into a larger latent vector, a decoder maps that latent vector back toward the original activation, and training minimises reconstruction error together with a penalty that discourages too many or too strongly active latent units Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://pair.withgoogle.com/explorables/sae/",
+     "domain": "pair.withgoogle.com",
+     "label": "Mapping LLMs with Sparse Autoencoders — Google PAIR Explorables. https://pair.withgoogle.com/explorables/sae/. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "Because the latent space is wider than the activation space, it is \"overcomplete\"; sparsity is what pushes the model to choose compact explanations rather than simply memorising the activation Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://pair.withgoogle.com/explorables/sae/",
+     "domain": "pair.withgoogle.com",
+     "label": "Mapping LLMs with Sparse Autoencoders — Google PAIR Explorables. https://pair.withgoogle.com/explorables/sae/. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "In practice, an SAE is trained on a large collection of activations captured from a chosen layer of a chosen model, and its dictionary is tied to that model, layer and data distribution Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "Researchers must also choose the dictionary width, the sparsity penalty and the activation corpus, all of which can change the features that emerge Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "The 2023 arXiv paper by Huben and colleagues, published at ICLR 2024, reported that this approach finds highly interpretable features in language models Source details in endnotes. Source details in endnotes..",
+   "modality": "reported_fact",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/abs/2309.08600",
+     "domain": "arxiv.org",
+     "label": "Sparse Autoencoders Find Highly Interpretable Features in Language Models — arXiv. https://arxiv.org/abs/2309.08600. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+     "domain": "proceedings.iclr.cc",
+     "label": "Sparse Autoencoders Find Highly Interpretable Features in Language Models — ICLR 2024 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "A later survey collects a fast-growing family of SAE variants and evaluation approaches Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "It is a learned latent direction in one SAE's dictionary, not a word or a fixed concept with a guarantee of independent meaning Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+     "domain": "proceedings.iclr.cc",
+     "label": "On the Limits of Sparse Autoencoders: A Theoretical Framework and Reweighted Remedy — ICLR 2026 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "Once an SAE is trained, a researcher can test a feature by intervening on it: increasing its activation to \"steer\" the model, suppressing it, or swapping it out in a controlled experiment and observing how outputs change Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://pair.withgoogle.com/explorables/sae/",
+     "domain": "pair.withgoogle.com",
+     "label": "Mapping LLMs with Sparse Autoencoders — Google PAIR Explorables. https://pair.withgoogle.com/explorables/sae/. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "If amplifying a feature makes a predicted behaviour more likely, or ablating it makes the behaviour disappear, that is evidence that the feature has causal influence on the task under study Source details in endnotes. Source details in endnotes..",
+   "modality": "inference",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://pair.withgoogle.com/explorables/sae/",
+     "domain": "pair.withgoogle.com",
+     "label": "Mapping LLMs with Sparse Autoencoders — Google PAIR Explorables. https://pair.withgoogle.com/explorables/sae/. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "A feature can influence one task while being redundant elsewhere, and the intervention can create activations that the model would not normally produce Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+     "domain": "proceedings.iclr.cc",
+     "label": "On the Limits of Sparse Autoencoders: A Theoretical Framework and Reweighted Remedy — ICLR 2026 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "A theoretical analysis published at ICLR 2026 argues that standard SAEs have limits and proposes a reweighted remedy Source details in endnotes..",
+   "modality": "disputed",
+   "markers": [
+    5
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+     "domain": "proceedings.iclr.cc",
+     "label": "On the Limits of Sparse Autoencoders: A Theoretical Framework and Reweighted Remedy — ICLR 2026 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "Standard SAE training optimises reconstruction and sparsity, not human interpretability or causal faithfulness, so a feature that looks meaningful on selected examples may still misdescribe the underlying computation Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+     "domain": "proceedings.iclr.cc",
+     "label": "On the Limits of Sparse Autoencoders: A Theoretical Framework and Reweighted Remedy — ICLR 2026 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "Evaluation also involves human or automated interpretability scoring, which can vary with the examples chosen and the scoring method Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/abs/2309.08600",
+     "domain": "arxiv.org",
+     "label": "Sparse Autoencoders Find Highly Interpretable Features in Language Models — arXiv. https://arxiv.org/abs/2309.08600. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+     "domain": "proceedings.iclr.cc",
+     "label": "Sparse Autoencoders Find Highly Interpretable Features in Language Models — ICLR 2024 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "A concept may be split across several feature units, merged with unrelated concepts, or missed altogether if the SAE has no incentive to encode it separately for the prompts being studied Source details in endnotes. Source details in endnotes..",
+   "modality": "speculation",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+     "domain": "proceedings.iclr.cc",
+     "label": "On the Limits of Sparse Autoencoders: A Theoretical Framework and Reweighted Remedy — ICLR 2026 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "Because the dictionary is trained at a specific layer and width, it is not a model-wide map that can be moved freely to another layer or model Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "Secondary explainers describe SAEs as recovering interpretable features Source details in endnotes., but the primary literature also documents limits and remedies Source details in endnotes..",
+   "modality": "reported_fact",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+     "domain": "proceedings.iclr.cc",
+     "label": "On the Limits of Sparse Autoencoders: A Theoretical Framework and Reweighted Remedy — ICLR 2026 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html. Accessed December 20, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://math.observer/breakthroughs/sparse-autoencoders-interpretable-features/",
+     "domain": "math.observer",
+     "label": "Sparse autoencoders recover interpretable features in language models — math.observer. https://math.observer/breakthroughs/sparse-autoencoders-interpretable-features/. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "A PNAS paper reports sparse autoencoders uncovering biologically interpretable features Source details in endnotes., and a Nature Methods paper describes InterPLM, which discovers interpretable features in protein language models Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://www.pnas.org/doi/10.1073/pnas.2506316122",
+     "domain": "pnas.org",
+     "label": "Sparse autoencoders uncover biologically interpretable features in … — PNAS. https://www.pnas.org/doi/10.1073/pnas.2506316122. Accessed December 20, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.nature.com/articles/s41592-025-02836-7",
+     "domain": "nature.com",
+     "label": "InterPLM: discovering interpretable features in protein language models — Nature Methods. https://www.nature.com/articles/s41592-025-02836-7. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "Those are useful demonstrations of utility in scientific domains, but they do not settle whether an SAE dictionary is complete or uniquely faithful; they show that some extracted features are interpretable and useful for the task at hand Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://www.pnas.org/doi/10.1073/pnas.2506316122",
+     "domain": "pnas.org",
+     "label": "Sparse autoencoders uncover biologically interpretable features in … — PNAS. https://www.pnas.org/doi/10.1073/pnas.2506316122. Accessed December 20, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.nature.com/articles/s41592-025-02836-7",
+     "domain": "nature.com",
+     "label": "InterPLM: discovering interpretable features in protein language models — Nature Methods. https://www.nature.com/articles/s41592-025-02836-7. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "- **What is the object of study?** The claim should specify the model, layer, activation dataset, dictionary width and sparsity setting; without those details, the feature may not replicate Source details in endnotes. Source details in endnotes.. - **How was interpretability measured?** Human raters, automated scoring, the examples shown and any baselines all matter, because \"highly interpretable\" is not a single standardised measurement Source details in endnotes. Source details in endnotes.. - **Does steering have controls?** A causal effect on one task is stronger when compared with random features or random directions and tested across several prompts Source details in endnotes. Source details in endnotes. Source details in endnotes.. - **Is coverage addressed?** A good study asks whether the dictionary misses features, splits them, or fails to reconstruct the relevant activations, rather than only showing successful examples Source details in endnotes. Source details in endnotes.. - **What is the publication and replication status?** ICLR 2024 Source details in endnotes., ICLR 2026 Source details in endnotes., PNAS Source details in endnotes. and Nature Methods Source details in endnotes. provide peer-reviewed evidence, but a single model-specific demonstration is not a universal mechanism.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/abs/2309.08600",
+     "domain": "arxiv.org",
+     "label": "Sparse Autoencoders Find Highly Interpretable Features in Language Models — arXiv. https://arxiv.org/abs/2309.08600. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+     "domain": "proceedings.iclr.cc",
+     "label": "Sparse Autoencoders Find Highly Interpretable Features in Language Models — ICLR 2024 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://pair.withgoogle.com/explorables/sae/",
+     "domain": "pair.withgoogle.com",
+     "label": "Mapping LLMs with Sparse Autoencoders — Google PAIR Explorables. https://pair.withgoogle.com/explorables/sae/. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+     "domain": "proceedings.iclr.cc",
+     "label": "On the Limits of Sparse Autoencoders: A Theoretical Framework and Reweighted Remedy — ICLR 2026 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html. Accessed December 20, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.pnas.org/doi/10.1073/pnas.2506316122",
+     "domain": "pnas.org",
+     "label": "Sparse autoencoders uncover biologically interpretable features in … — PNAS. https://www.pnas.org/doi/10.1073/pnas.2506316122. Accessed December 20, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.nature.com/articles/s41592-025-02836-7",
+     "domain": "nature.com",
+     "label": "InterPLM: discovering interpretable features in protein language models — Nature Methods. https://www.nature.com/articles/s41592-025-02836-7. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "The defensible conclusion is that sparse autoencoders have made real progress on the feature-extraction problem: they can find candidate features that people can interpret and sometimes causally manipulate Source details in endnotes. Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    2,
+    3,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://arxiv.org/abs/2309.08600",
+     "domain": "arxiv.org",
+     "label": "Sparse Autoencoders Find Highly Interpretable Features in Language Models — arXiv. https://arxiv.org/abs/2309.08600. Accessed December 20, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+     "domain": "proceedings.iclr.cc",
+     "label": "Sparse Autoencoders Find Highly Interpretable Features in Language Models — ICLR 2024 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html. Accessed December 20, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://pair.withgoogle.com/explorables/sae/",
+     "domain": "pair.withgoogle.com",
+     "label": "Mapping LLMs with Sparse Autoencoders — Google PAIR Explorables. https://pair.withgoogle.com/explorables/sae/. Accessed December 20, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/sparse-autoencoders/",
+   "text": "What they have not yet delivered is a reliable guarantee that the resulting dictionary captures the model's full, true set of features Source details in endnotes. Source details in endnotes..",
+   "modality": "statement",
+   "markers": [
+    1,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/html/2503.05613v3",
+     "domain": "arxiv.org",
+     "label": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models — arXiv. https://arxiv.org/html/2503.05613v3. Accessed December 20, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+     "domain": "proceedings.iclr.cc",
+     "label": "On the Limits of Sparse Autoencoders: A Theoretical Framework and Reweighted Remedy — ICLR 2026 Proceedings. https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html. Accessed December 20, 2026"
+    }
+   ]
+  }
+ ]
+}

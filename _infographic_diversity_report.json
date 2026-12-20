@@ -1,0 +1,100 @@
+{
+  "generated_at_utc": "2026-12-20T20:43:34.783790Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 3,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "Mechanistic_interpretability_of_la_fd5579_index",
+      "title": "Mechanistic interpretability of large language mod: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Mechanistic_interpretability_of_la_fd5579",
+      "title": "Can We Really See Inside a Large Language Model?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "versus",
+        "fact_box_sidebar"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "Causal Testing via Activation Patching",
+        "Behavioral vs Mechanistic Explanations",
+        "Transformer Components and Circuits"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Mechanistic_interpretability_of_la_fd5579_activation_patching_circuits_6c4571",
+      "title": "Does Activation Patching Prove an LLM Circuit Is Real?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_history",
+        "comparison_columns",
+        "pyramid_levels"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "taxonomy"
+      ],
+      "titles": [
+        "Activation Patching Methodology Workflow",
+        "Patching Evidence vs. Circuit Proofs",
+        "Mechanistic Interpretability Case Studies"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Mechanistic_interpretability_of_la_fd5579_sparse_autoencoder_features_65d36c",
+      "title": "Can Sparse Autoencoders Find the Features Inside an LLM?",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "cards_grid",
+        "list_vertical"
+      ],
+      "roles": [
+        "process",
+        "summary",
+        "summary"
+      ],
+      "titles": [
+        "Sparse Autoencoder Feature Extraction Flow",
+        "SAE Feature Interpretation vs. Reality",
+        "SAE Applications in Scientific Domains"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

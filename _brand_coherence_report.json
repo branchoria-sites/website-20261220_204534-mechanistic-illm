@@ -1,0 +1,18 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Mechanistic Interpretability",
+ "brand_tokens_searched": [
+  "mechanistic",
+  "interpretability"
+ ],
+ "full_phrase_match_count": 5,
+ "generated_at": "2026-12-20T20:43:34",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...ty-of-large/' | relative_url }}\" title=\"mechanistic interpretability\" aria-label=\"open page: mechanistic int...\"; pages/Mechanistic_interpretability_of_la_fd5579.md: \"...elative_url }}\" alt=\"overview image for mechanistic interpretability of large language mod\" width=\"1344\" hei...\"; pages/Mechanistic_interpretability_of_la_fd5579_activation_patching_circuits_6c4571.md: \"...<span class=\"article-branch-link-short\">mechanistic interpretability of large language mod</span><span class...\"; pages/Mechanistic_interpretability_of_la_fd5579_index.md: \"## explore topics in mechanistic interpretability of large language mod the following pa...\"; pages/Mechanistic_interpretability_of_la_fd5579_sparse_autoencoder_features_65d36c.md: \"...<span class=\"article-branch-link-short\">mechanistic interpretability of large language mod</span><span class...\"",
+ "page_sources_scanned": 5,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 0,
+ "verdict": "coherent",
+ "warning": false
+}

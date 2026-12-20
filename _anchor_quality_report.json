@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "links_scanned": 25,
+  "unreadable_destination_total": 9,
+  "links": [
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579.md",
+      "anchor": "https://en.wikipedia.org/wiki/Mechanistic\\_interpretability",
+      "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579.md",
+      "anchor": "https://en.wikipedia.org/wiki/Large\\_language\\_model",
+      "target": "https://en.wikipedia.org/wiki/Large_language_model",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579.md",
+      "anchor": "https://www.anthropic.com/research/mapping-mind-language-model",
+      "target": "https://www.anthropic.com/research/mapping-mind-language-model",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579.md",
+      "anchor": "https://arxiv.org/abs/2602.11180",
+      "target": "https://arxiv.org/abs/2602.11180",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579.md",
+      "anchor": "https://aclanthology.org/2025.findings-acl.679/",
+      "target": "https://aclanthology.org/2025.findings-acl.679/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579.md",
+      "anchor": "https://arxiv.org/abs/2407.11215",
+      "target": "https://arxiv.org/abs/2407.11215",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579.md",
+      "anchor": "https://dl.acm.org/doi/10.1145/3677052.3698612",
+      "target": "https://dl.acm.org/doi/10.1145/3677052.3698612",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579.md",
+      "anchor": "https://journals.sagepub.com/doi/10.3233/FAIA260476",
+      "target": "https://journals.sagepub.com/doi/10.3233/FAIA260476",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579.md",
+      "anchor": "https://link.springer.com/article/10.1007/s11098-026-02513-1",
+      "target": "https://link.springer.com/article/10.1007/s11098-026-02513-1",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579_activation_patching_circuits_6c4571.md",
+      "anchor": "https://aclanthology.org/2026.emnlp-main.1562/",
+      "target": "https://aclanthology.org/2026.emnlp-main.1562/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579_activation_patching_circuits_6c4571.md",
+      "anchor": "https://arxiv.org/html/2404.15255v1",
+      "target": "https://arxiv.org/html/2404.15255v1",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579_activation_patching_circuits_6c4571.md",
+      "anchor": "https://arxiv.org/abs/2404.15255",
+      "target": "https://arxiv.org/abs/2404.15255",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579_activation_patching_circuits_6c4571.md",
+      "anchor": "https://link.springer.com/chapter/10.1007/978-3-032-38410-2\\_42",
+      "target": "https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579_activation_patching_circuits_6c4571.md",
+      "anchor": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+      "target": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579_activation_patching_circuits_6c4571.md",
+      "anchor": "https://dejan.ai/blog/advanced-interpretability-techniques-for-tracing-llm-activations/",
+      "target": "https://dejan.ai/blog/advanced-interpretability-techniques-for-tracing-llm-activations/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579_activation_patching_circuits_6c4571.md",
+      "anchor": "https://doi.org/10.18653/v1/2024.blackboxnlp-1.25",
+      "target": "https://doi.org/10.18653/v1/2024.blackboxnlp-1.25",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579_activation_patching_circuits_6c4571.md",
+      "anchor": "https://en.wikipedia.org/wiki/Transformer\\_%28deep\\_learning%29",
+      "target": "https://en.wikipedia.org/wiki/Transformer_%28deep_learning%29",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579_sparse_autoencoder_features_65d36c.md",
+      "anchor": "https://arxiv.org/html/2503.05613v3",
+      "target": "https://arxiv.org/html/2503.05613v3",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579_sparse_autoencoder_features_65d36c.md",
+      "anchor": "https://arxiv.org/abs/2309.08600",
+      "target": "https://arxiv.org/abs/2309.08600",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579_sparse_autoencoder_features_65d36c.md",
+      "anchor": "https://proceedings.iclr.cc/paper\\_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+      "target": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579_sparse_autoencoder_features_65d36c.md",
+      "anchor": "https://pair.withgoogle.com/explorables/sae/",
+      "target": "https://pair.withgoogle.com/explorables/sae/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579_sparse_autoencoder_features_65d36c.md",
+      "anchor": "https://proceedings.iclr.cc/paper\\_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+      "target": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579_sparse_autoencoder_features_65d36c.md",
+      "anchor": "https://math.observer/breakthroughs/sparse-autoencoders-interpretable-features/",
+      "target": "https://math.observer/breakthroughs/sparse-autoencoders-interpretable-features/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579_sparse_autoencoder_features_65d36c.md",
+      "anchor": "https://www.pnas.org/doi/10.1073/pnas.2506316122",
+      "target": "https://www.pnas.org/doi/10.1073/pnas.2506316122",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Mechanistic_interpretability_of_la_fd5579_sparse_autoencoder_features_65d36c.md",
+      "anchor": "https://www.nature.com/articles/s41592-025-02836-7",
+      "target": "https://www.nature.com/articles/s41592-025-02836-7",
+      "generic": false,
+      "probable_mismatch": false
+    }
+  ],
+  "generic_anchor_total": 0,
+  "probable_mismatch_total": 0,
+  "overoptimized_anchors": {},
+  "overoptimized_anchor_total": 0,
+  "rule": {
+    "generic_vocabulary": [
+      "click here",
+      "details",
+      "here",
+      "learn more",
+      "more info",
+      "read more",
+      "see more",
+      "this article",
+      "this page"
+    ],
+    "max_distinct_destinations_per_anchor": 1
+  },
+  "grants_authority": false,
+  "site_id": "l5-20261220-s2-mechanistic-interpretability",
+  "pages_read": 4,
+  "status": "measured"
+}

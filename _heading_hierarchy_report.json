@@ -1,0 +1,383 @@
+{
+  "site_id": "l5-20261220-s2-mechanistic-interpretability",
+  "status": "measured",
+  "pages_read": 4,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Mechanistic_interpretability_of_la_fd5579.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Can We Really See Inside a Large Language Model?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 677,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3528,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 3673,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What “mechanistic” adds to ordinary model explanations",
+            "position": 4658,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The transformer as a circuit: attention, MLPs and the residual stream",
+            "position": 9312,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Induction heads show what a circuit claim looks like",
+            "position": 16940,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Superposition and sparse autoencoders: features without a clean neuron",
+            "position": 21657,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Activation patching turns correlation into a causal test",
+            "position": 30036,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the evidence is strongest — and where it is still thin",
+            "position": 34852,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to judge a mechanistic-interpretability claim",
+            "position": 46121,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 55627,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "A I Artificial Intelligence 4 Movie Poster Art Print Film Collector Dark RoomDec",
+            "position": 61544,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "A.I. Artificial Intelligence - Jude Law - One Sheet Cinema Poster",
+            "position": 67166,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "AI ARTIFICIAL INTELLIGENCE . 2001 ORIGINAL MOVIE POSTER vintage 24 YEARS OLD",
+            "position": 72806,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "METAL POSTER A.I. Artificial Intelligence SIGN PLAQUE Film Movie A6 A5 A4 A3",
+            "position": 78026,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 81572,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 17,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Mechanistic_interpretability_of_la_fd5579_activation_patching_circuits_6c4571.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Does Activation Patching Prove an LLM Circuit Is Real?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1051,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1196,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2206,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What activation patching can—and cannot—prove",
+            "position": 7064,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How patching separates correlation from cause",
+            "position": 16339,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Circuit claims in practice: induction heads, syllogisms and legal QA",
+            "position": 23136,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Redundancy, controls and the contested part of circuit discovery",
+            "position": 33268,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to read a patching claim",
+            "position": 47601,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 59675,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "METAL POSTER A.I. Artificial Intelligence SIGN PLAQUE Film Movie A6 A5 A4 A3",
+            "position": 65170,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "A.I. Artificial Intelligence - Jude Law - One Sheet Cinema Poster",
+            "position": 69954,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "AI - Artificial Intelligence (Poster + Slipcase) Blu-Ray",
+            "position": 75138,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "AI ARTIFICIAL INTELLIGENCE . 2001 ORIGINAL MOVIE POSTER vintage 24 YEARS OLD",
+            "position": 79906,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 84292,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Mechanistic_interpretability_of_la_fd5579_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Mechanistic interpretability of large language mod: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Mechanistic interpretability of large language mod",
+            "position": 72,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Mechanistic_interpretability_of_la_fd5579_sparse_autoencoder_features_65d36c.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Can Sparse Autoencoders Find the Features Inside an LLM?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1068,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1213,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2239,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why superposition hides clean features",
+            "position": 8817,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How a sparse autoencoder extracts candidate features",
+            "position": 15382,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What feature steering proves — and what it cannot",
+            "position": 25522,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What remains contested: coverage, splitting and faithfulness",
+            "position": 32556,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to judge an SAE claim without overclaiming",
+            "position": 45249,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 64121,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "AI ARTIFICIAL INTELLIGENCE . 2001 ORIGINAL MOVIE POSTER vintage 24 YEARS OLD",
+            "position": 70032,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "AI - Artificial Intelligence (Poster + Slipcase) Blu-Ray",
+            "position": 75212,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "A I Artificial Intelligence 4 Movie Poster Art Print Film Collector Dark RoomDec",
+            "position": 79986,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "METAL POSTER A.I. Artificial Intelligence SIGN PLAQUE Film Movie A6 A5 A4 A3",
+            "position": 85204,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 88750,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

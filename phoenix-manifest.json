@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "l5-20261220-s2-mechanistic-interpretability",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "Mechanistic Interpretability",
+    "canonical_url": "",
+    "description": "Practical guides on Mechanistic Interpretability, organized for fast browsing and comparison.",
+    "primary_focus_id": "ai",
+    "focus_ids": [
+      "ai",
+      "science",
+      "technology"
+    ],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-2a63d7503d32002d3233",
+  "previous_release_id": "release-2a63d7503d32002d3233",
+  "generated_at": "2026-12-20T20:43:15Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "l5-20261220-s2-mechanistic-interpretability:page:d8049355f1eb7c68e91bb9ef",
+      "logical_id": "mechanistic-interpretability-of-la-fd5579",
+      "identity_source": "article_manifest",
+      "canonical_url": "/mechanistic-interpretability-of-large/",
+      "title": "Can We Really See Inside a Large Language Model?",
+      "summary": "Mechanistic interpretability (often shortened to “mech interp”) is the attempt to reverse-engineer the internal computations of a large language model (LLM) into human-understandable mechanisms: which components read which information, how they combine it, and how that computation produces a behaviour.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "mechanistic-interpretability-of-large-language-mod"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:e270b746d429e7f2683171edbe649d6fbcc158201c02f89ad227b37254cbb64f",
+      "reconciliation_fingerprint": "sha256:3d01cf568bff6628caff0011d675780da41600d030a501476c0360b616421aae",
+      "updated_at": "2026-12-20T20:40:36Z"
+    },
+    {
+      "id": "l5-20261220-s2-mechanistic-interpretability:page:623f0cb2c78f6585b5620454",
+      "logical_id": "mechanistic-interpretability-of-la-fd5579-activation-patching-circuits-6c4571",
+      "identity_source": "article_manifest",
+      "canonical_url": "/does-activation-patching-prove-an-llm/",
+      "title": "Activation Patching",
+      "summary": "Activation patching tests whether swapping an internal signal changes behaviour, making it central to evidence about attention heads and circuits.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l5-20261220-s2-mechanistic-interpretability:page:d8049355f1eb7c68e91bb9ef"
+      },
+      "tags": [
+        "mechanistic-interpretability-of-large-language-mod",
+        "activation-patching"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:bc1faf90248f92b4ee055eb30010dc5e9f05b168e931bd9de64104e6789c36c5",
+      "reconciliation_fingerprint": "sha256:b2f60049e055413866093006a2fea0433db2f8d6a2a17f50b1ffd2852bdcbea8",
+      "updated_at": "2026-12-20T20:40:44Z"
+    },
+    {
+      "id": "l5-20261220-s2-mechanistic-interpretability:page:93b4295270b12adc2f3ac2b4",
+      "logical_id": "mechanistic-interpretability-of-la-fd5579:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "/mechanistic-interpretability-of-large-language-mod/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of Mechanistic interpretability of large language mod, covering Activation Patching and Sparse Autoencoders.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l5-20261220-s2-mechanistic-interpretability:page:d8049355f1eb7c68e91bb9ef"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:dd55bb6b2221f3cff219669d38193740a8baf92a3d6778b733d58bdd7dcf7506",
+      "reconciliation_fingerprint": "sha256:a7be516a2f9a4bdbab9fa0bf0f67ed6c2e77bd530269cc4c503e8617886ac9ce",
+      "updated_at": "2026-12-20"
+    },
+    {
+      "id": "l5-20261220-s2-mechanistic-interpretability:page:09b23d64ac0fc50367337623",
+      "logical_id": "mechanistic-interpretability-of-la-fd5579-sparse-autoencoder-features-65d36c",
+      "identity_source": "article_manifest",
+      "canonical_url": "/sparse-autoencoders/",
+      "title": "Sparse Autoencoders",
+      "summary": "Sparse autoencoders try to separate overlapping concepts into interpretable features, but their coverage and faithfulness remain contested.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l5-20261220-s2-mechanistic-interpretability:page:d8049355f1eb7c68e91bb9ef"
+      },
+      "tags": [
+        "mechanistic-interpretability-of-large-language-mod",
+        "sparse-autoencoders"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:34cab4085d96aa06ec7001fec5732dfd8a543ea26438d2d59590275b2d49b2e2",
+      "reconciliation_fingerprint": "sha256:2451f39e4c2c407edbda9b0414dab681036a518c938d0fdfcbab5db381a4c2fb",
+      "updated_at": "2026-12-20T20:40:40Z"
+    }
+  ]
+}

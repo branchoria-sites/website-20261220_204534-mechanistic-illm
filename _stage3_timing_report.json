@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "page_count": 3,
+  "total_page_seconds": 38.2903,
+  "average_page_seconds": 12.7634,
+  "phase_totals_seconds": {
+    "media_svg": 30.0636,
+    "monetization": 6.582,
+    "content_assembly": 0.8146,
+    "quality_write": 0.583,
+    "preparation": 0.0877,
+    "content_cleanup_final": 0.076,
+    "internal_links": 0.0716,
+    "youtube": 0.0102,
+    "content_cleanup_initial": 0.0014
+  },
+  "slowest_pages": [
+    {
+      "base_name": "Mechanistic_interpretability_of_la_fd5579",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 13.566,
+      "phases": {
+        "preparation": 0.0288,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0287,
+        "content_cleanup_final": 0.0302,
+        "media_svg": 9.2876,
+        "youtube": 0.0037,
+        "content_assembly": 0.2401,
+        "monetization": 3.7669,
+        "quality_write": 0.1794
+      }
+    },
+    {
+      "base_name": "Mechanistic_interpretability_of_la_fd5579_activation_patching_circuits_6c4571",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.6741,
+      "phases": {
+        "preparation": 0.0301,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0209,
+        "content_cleanup_final": 0.0232,
+        "media_svg": 10.8489,
+        "youtube": 0.0036,
+        "content_assembly": 0.2982,
+        "monetization": 1.2634,
+        "quality_write": 0.1852
+      }
+    },
+    {
+      "base_name": "Mechanistic_interpretability_of_la_fd5579_sparse_autoencoder_features_65d36c",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.0502,
+      "phases": {
+        "preparation": 0.0288,
+        "content_cleanup_initial": 0.0004,
+        "internal_links": 0.022,
+        "content_cleanup_final": 0.0226,
+        "media_svg": 9.9271,
+        "youtube": 0.0029,
+        "content_assembly": 0.2763,
+        "monetization": 1.5517,
+        "quality_write": 0.2184
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "Mechanistic_interpretability_of_la_fd5579",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 13.566,
+      "phases": {
+        "preparation": 0.0288,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0287,
+        "content_cleanup_final": 0.0302,
+        "media_svg": 9.2876,
+        "youtube": 0.0037,
+        "content_assembly": 0.2401,
+        "monetization": 3.7669,
+        "quality_write": 0.1794
+      }
+    },
+    {
+      "base_name": "Mechanistic_interpretability_of_la_fd5579_sparse_autoencoder_features_65d36c",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.0502,
+      "phases": {
+        "preparation": 0.0288,
+        "content_cleanup_initial": 0.0004,
+        "internal_links": 0.022,
+        "content_cleanup_final": 0.0226,
+        "media_svg": 9.9271,
+        "youtube": 0.0029,
+        "content_assembly": 0.2763,
+        "monetization": 1.5517,
+        "quality_write": 0.2184
+      }
+    },
+    {
+      "base_name": "Mechanistic_interpretability_of_la_fd5579_activation_patching_circuits_6c4571",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.6741,
+      "phases": {
+        "preparation": 0.0301,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0209,
+        "content_cleanup_final": 0.0232,
+        "media_svg": 10.8489,
+        "youtube": 0.0036,
+        "content_assembly": 0.2982,
+        "monetization": 1.2634,
+        "quality_write": 0.1852
+      }
+    }
+  ],
+  "timed_pages": 3,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": true,
+    "mode": "process",
+    "worker_count": 3,
+    "workers_raw": "auto",
+    "max_workers": 3,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 3,
+    "reused_pages": 0,
+    "rebuilt_pages": 3,
+    "error_pages": 0,
+    "page_work_wall_seconds": 25.1076,
+    "rebuilt_pages_per_minute": 7.1691,
+    "queued_rebuild_pages_per_minute": 7.1691,
+    "apparent_page_work_speedup": 1.525,
+    "youtube_cache_prepare": {
+      "entries": 0,
+      "updated": false,
+      "elapsed_seconds": 0.0002
+    },
+    "process_worker_diagnostics": {
+      "completed_pages": 3,
+      "successful_pages": 3,
+      "failed_pages": 0,
+      "worker_summary": {
+        "39748": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 13.5787,
+          "max_worker_seconds": 13.5787,
+          "last_base_name": "Mechanistic_interpretability_of_la_fd5579"
+        },
+        "54796": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 12.0644,
+          "max_worker_seconds": 12.0644,
+          "last_base_name": "Mechanistic_interpretability_of_la_fd5579_sparse_autoencoder_features_65d36c"
+        },
+        "41864": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 12.6859,
+          "max_worker_seconds": 12.6859,
+          "last_base_name": "Mechanistic_interpretability_of_la_fd5579_activation_patching_circuits_6c4571"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "Mechanistic_interpretability_of_la_fd5579",
+          "level": 1,
+          "success": true,
+          "worker_pid": 39748,
+          "worker_duration_seconds": 13.5787,
+          "total_seconds": 13.566,
+          "worker_started_at_utc": "2026-12-20T20:42:52.791994Z",
+          "worker_finished_at_utc": "2026-12-20T20:43:06.358012Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Mechanistic_interpretability_of_la_fd5579_activation_patching_circuits_6c4571",
+          "level": 2,
+          "success": true,
+          "worker_pid": 41864,
+          "worker_duration_seconds": 12.6859,
+          "total_seconds": 12.6741,
+          "worker_started_at_utc": "2026-12-20T20:43:00.850598Z",
+          "worker_finished_at_utc": "2026-12-20T20:43:13.524794Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Mechanistic_interpretability_of_la_fd5579_sparse_autoencoder_features_65d36c",
+          "level": 2,
+          "success": true,
+          "worker_pid": 54796,
+          "worker_duration_seconds": 12.0644,
+          "total_seconds": 12.0502,
+          "worker_started_at_utc": "2026-12-20T20:42:56.772270Z",
+          "worker_finished_at_utc": "2026-12-20T20:43:08.822525Z",
+          "result_merge_seconds": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "contract_version": "SLUG_PERMALINK_HISTORY_V1",
+  "lifecycle_contract_version": "SLUG_LIFECYCLE_CONTRACT_V1",
+  "pages": {
+    "Mechanistic_interpretability_of_la_fd5579": {
+      "permalink": "/mechanistic-interpretability-of-large/",
+      "title": "Can We Really See Inside a Large Language Model?"
+    },
+    "Mechanistic_interpretability_of_la_fd5579_activation_patching_circuits_6c4571": {
+      "permalink": "/does-activation-patching-prove-an-llm/",
+      "title": "Does Activation Patching Prove an LLM Circuit Is Real?"
+    },
+    "Mechanistic_interpretability_of_la_fd5579_index": {
+      "permalink": "/mechanistic-interpretability-of-large-language-mod/contents/",
+      "title": "Mechanistic interpretability of large language mod: All Topics"
+    },
+    "Mechanistic_interpretability_of_la_fd5579_sparse_autoencoder_features_65d36c": {
+      "permalink": "/sparse-autoencoders/",
+      "title": "Can Sparse Autoencoders Find the Features Inside an LLM?"
+    }
+  },
+  "records": []
+}

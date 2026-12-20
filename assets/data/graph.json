@@ -1,0 +1,899 @@
+{
+ "nodes": [
+  {
+   "id": "/mechanistic-interpretability-of-large/",
+   "label": "Can We Really See Inside a Large Language Model?",
+   "kind": "page",
+   "words": 1790
+  },
+  {
+   "id": "/does-activation-patching-prove-an-llm/",
+   "label": "Does Activation Patching Prove an LLM Circuit Is Real?",
+   "kind": "page",
+   "words": 1588
+  },
+  {
+   "id": "/sparse-autoencoders/",
+   "label": "Can Sparse Autoencoders Find the Features Inside an LLM?",
+   "kind": "page",
+   "words": 1594
+  }
+ ],
+ "edges": [
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://www.anthropic.com/research/mapping-mind-language-model",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://arxiv.org/abs/2602.11180",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Large_language_model",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Large_language_model",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Large_language_model",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://www.anthropic.com/research/mapping-mind-language-model",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://www.anthropic.com/research/mapping-mind-language-model",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://www.anthropic.com/research/mapping-mind-language-model",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://arxiv.org/abs/2602.11180",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://arxiv.org/abs/2602.11180",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://arxiv.org/abs/2602.11180",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://www.anthropic.com/research/mapping-mind-language-model",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://aclanthology.org/2025.findings-acl.679/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://arxiv.org/abs/2407.11215",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://dl.acm.org/doi/10.1145/3677052.3698612",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://journals.sagepub.com/doi/10.3233/FAIA260476",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://link.springer.com/article/10.1007/s11098-026-02513-1",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://www.anthropic.com/research/mapping-mind-language-model",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://arxiv.org/abs/2602.11180",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://link.springer.com/article/10.1007/s11098-026-02513-1",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://arxiv.org/abs/2602.11180",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://arxiv.org/abs/2602.11180",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://arxiv.org/abs/2602.11180",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://aclanthology.org/2025.findings-acl.679/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://arxiv.org/abs/2602.11180",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://www.anthropic.com/research/mapping-mind-language-model",
+   "kind": "cites"
+  },
+  {
+   "source": "/mechanistic-interpretability-of-large/",
+   "target": "https://arxiv.org/abs/2602.11180",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://aclanthology.org/2026.emnlp-main.1562/",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://dejan.ai/blog/advanced-interpretability-techniques-for-tracing-llm-activations/",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://en.wikipedia.org/wiki/Transformer_%28deep_learning%29",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://aclanthology.org/2026.emnlp-main.1562/",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://doi.org/10.18653/v1/2024.blackboxnlp-1.25",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://aclanthology.org/2026.emnlp-main.1562/",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://doi.org/10.18653/v1/2024.blackboxnlp-1.25",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://dejan.ai/blog/advanced-interpretability-techniques-for-tracing-llm-activations/",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://doi.org/10.18653/v1/2024.blackboxnlp-1.25",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://doi.org/10.18653/v1/2024.blackboxnlp-1.25",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://dejan.ai/blog/advanced-interpretability-techniques-for-tracing-llm-activations/",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://aclanthology.org/2026.emnlp-main.1562/",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://www.llms.blog/posts/activation-patching-and-causal-tracing-mathematical-foundations-counterfactual-interventions-and-circuit-discovery-in-large-language-models",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://arxiv.org/html/2404.15255v1",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://link.springer.com/chapter/10.1007/978-3-032-38410-2_42",
+   "kind": "cites"
+  },
+  {
+   "source": "/does-activation-patching-prove-an-llm/",
+   "target": "https://doi.org/10.18653/v1/2024.blackboxnlp-1.25",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://pair.withgoogle.com/explorables/sae/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/abs/2309.08600",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://www.pnas.org/doi/10.1073/pnas.2506316122",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://pair.withgoogle.com/explorables/sae/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/abs/2309.08600",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://pair.withgoogle.com/explorables/sae/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://pair.withgoogle.com/explorables/sae/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://pair.withgoogle.com/explorables/sae/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/abs/2309.08600",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://pair.withgoogle.com/explorables/sae/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://pair.withgoogle.com/explorables/sae/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/abs/2309.08600",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://math.observer/breakthroughs/sparse-autoencoders-interpretable-features/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://www.pnas.org/doi/10.1073/pnas.2506316122",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://www.nature.com/articles/s41592-025-02836-7",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://www.pnas.org/doi/10.1073/pnas.2506316122",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://www.nature.com/articles/s41592-025-02836-7",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/abs/2309.08600",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://pair.withgoogle.com/explorables/sae/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://www.pnas.org/doi/10.1073/pnas.2506316122",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://www.nature.com/articles/s41592-025-02836-7",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/abs/2309.08600",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://pair.withgoogle.com/explorables/sae/",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://arxiv.org/html/2503.05613v3",
+   "kind": "cites"
+  },
+  {
+   "source": "/sparse-autoencoders/",
+   "target": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc6bd0eef19459655d5b097af783661d-Abstract-Conference.html",
+   "kind": "cites"
+  }
+ ]
+}
