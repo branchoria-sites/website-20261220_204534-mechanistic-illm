@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://branchoria-sites.github.io/website-20261220_204534-mechanistic-illm/sitemap.xml
+Sitemap: http://mechanistic-interpretability.branchoria.com/sitemap.xml
